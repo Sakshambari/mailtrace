@@ -1,4 +1,3 @@
-import React from 'react';
 import { type TraceReport } from '../api/client';
 import { Mail, Globe, MapPin } from 'lucide-react';
 

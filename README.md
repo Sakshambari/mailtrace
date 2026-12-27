@@ -1,5 +1,7 @@
 # MailTrace AI
 
+![CI](https://github.com/Sakshambari/mailtrace/actions/workflows/ci.yml/badge.svg)
+
 Email forensics tool: upload an `.eml` file or paste the raw source of a suspicious email and get a trace report.
 
 ## What it checks

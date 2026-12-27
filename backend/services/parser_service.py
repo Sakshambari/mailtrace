@@ -43,6 +43,7 @@ def _build_parsed_email(mail, case_id: Optional[str] = None) -> ParsedEmail:
     subject = mail.subject
     from_address = _format_address(mail.from_)
     reply_to = _format_address(mail.reply_to) if mail.reply_to else headers_dict.get("Reply-To")
+    reply_to = reply_to or None  # a missing header can come back as ""
     return_path = headers_dict.get("Return-Path")
     message_id = headers_dict.get("Message-ID")
     date_val = mail.date

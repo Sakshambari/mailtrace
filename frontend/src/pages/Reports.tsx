@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Shield, ShieldAlert, ShieldCheck, AlertTriangle, Clock, History, Mail, Search, Filter } from 'lucide-react';
 import { getReports, type ReportSummary } from '../api/client';

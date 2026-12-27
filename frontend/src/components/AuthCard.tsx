@@ -1,5 +1,4 @@
-import React from 'react';
-import { Shield, ShieldAlert, ShieldCheck, ShieldX, AlertTriangle, CheckCircle2, XCircle, MinusCircle } from 'lucide-react';
+import { Shield, AlertTriangle, CheckCircle2, XCircle, MinusCircle } from 'lucide-react';
 import type { AuthResult } from '../api/client';
 
 interface AuthCardProps {

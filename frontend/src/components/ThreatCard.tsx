@@ -1,4 +1,3 @@
-import React from 'react';
 import { Brain, Zap, Eye } from 'lucide-react';
 import type { ContentThreat } from '../api/client';
 

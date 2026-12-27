@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Shield, ShieldAlert, ShieldCheck, Mail, Globe, MapPin, AlertTriangle, Fingerprint, Lock, ShieldHalf, ChevronRight, Scan, ArrowLeft, Download, RefreshCw } from 'lucide-react';
+import { useState } from 'react';
+import { ShieldCheck, Globe, Scan, Download, RefreshCw } from 'lucide-react';
 import { jsPDF } from 'jspdf';
 
 import UploadZone from '../components/UploadZone';
@@ -111,7 +110,7 @@ export default function Dashboard() {
       pdf.text(`Confidence: ${Math.round(report.content_threat.confidence * 100)}%`, leftMargin, yOffset);
       yOffset += 15;
       
-      const explanationLines = pdf.splitTextToSize(report.content_threat.explanation, 500);
+      const explanationLines = pdf.splitTextToSize(`Key terms: ${report.content_threat.explanation_tokens.join(', ') || 'none'}`, 500);
       pdf.text(explanationLines, leftMargin, yOffset);
       yOffset += (explanationLines.length * 15) + 20;
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Route, Mail, Clock, Link2, Paperclip, Hash, User, ArrowRight } from 'lucide-react';
+import { Route, Mail, Clock, Link2, Paperclip, Hash, User } from 'lucide-react';
 import type { ParsedEmail } from '../api/client';
 
 interface HeaderCardProps {
