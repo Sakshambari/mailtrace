@@ -1,0 +1,22 @@
+Return-Path: <john.doe@example.com>
+Delivered-To: recipient@company.com
+Received: from mail.example.com (mail.example.com [192.168.1.100])
+	by mx.company.com (Postfix) with ESMTPS id A1B2C3D4
+	for <recipient@company.com>; Fri,  4 Sep 2026 10:00:00 +0000 (UTC)
+Received: from desktop.example.com (desktop.example.com [192.168.1.50])
+	by mail.example.com (Postfix) with ESMTPSA id E5F6G7H8
+	for <recipient@company.com>; Fri,  4 Sep 2026 09:59:58 +0000 (UTC)
+Message-ID: <202609041000.12345@example.com>
+Date: Fri, 4 Sep 2026 10:00:00 +0000
+From: John Doe <john.doe@example.com>
+To: Recipient <recipient@company.com>
+Subject: Weekly Project Update
+Content-Type: text/plain; charset="utf-8"
+
+Hi team,
+
+Here is the weekly update. Everything is on track for next week's release.
+Check out the dashboard at https://dashboard.example.com.
+
+Best,
+John

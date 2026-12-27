@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #000000;
+  --color-bg-surface: #0a0a0a;
+  --color-bg-surface-alt: #141414;
+  
+  --color-border-subtle: rgba(0, 240, 255, 0.15);
+  --color-border-glass: rgba(0, 240, 255, 0.25);
+  
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a0a0a0;
+  
+  --color-brand-primary: #00f0ff; /* Neon Cyan */
+  --color-brand-accent: #ff003c; /* Neon Magenta/Red */
+  
+  --color-risk-critical: #ff003c;
+  --color-risk-high: #ff9e00;
+  --color-risk-medium: #fcee0a;
+  --color-risk-low: #39ff14; /* Neon Green */
+
+  --color-status-pass: #39ff14;
+  --color-status-fail: #ff003c;
+  --color-status-neutral: #a0a0a0;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Neon glow gradients */
+    background-image: radial-gradient(circle at top right, rgba(0, 240, 255, 0.08), transparent 40%),
+                      radial-gradient(circle at bottom left, rgba(255, 0, 60, 0.08), transparent 40%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+/* Glassmorphism Utilities with Neon Glows */
+@layer utilities {
+  .glass-card {
+    background: rgba(10, 10, 10, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-border-glass);
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.05), inset 0 0 20px rgba(0, 0, 0, 0.5);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .glass-card:hover {
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.15), inset 0 0 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  .glass-panel {
+    background: rgba(20, 20, 20, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--color-border-subtle);
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-surface-alt);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary);
+}
+
+/* Animation utilities */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-in-from-bottom {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(34, 211, 238, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(34, 211, 238, 0.4); }
+}
+
+.animate-in {
+  animation: fade-in 0.5s cubic-bezier(0.16, 1, 0.3, 1), slide-in-from-bottom 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s infinite;
+}

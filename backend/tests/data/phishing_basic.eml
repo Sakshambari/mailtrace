@@ -1,0 +1,20 @@
+Return-Path: <admin@micros0ft-support.com>
+Delivered-To: victim@company.com
+Received: from evil-smtp.attacker.com (attacker.com [103.103.103.103])
+	by mx.company.com (Postfix) with ESMTPS id XYZ123
+	for <victim@company.com>; Fri,  4 Sep 2026 11:00:00 +0000 (UTC)
+Message-ID: <attack12345@micros0ft-support.com>
+Date: Fri, 4 Sep 2026 11:00:00 +0000
+From: IT Support <admin@micros0ft-support.com>
+Reply-To: it-desk@micros0ft-support.com
+To: victim@company.com
+Subject: URGENT: Password Expiry Notice
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Dear user,</p>
+<p>Your password will expire in 2 hours. Please <a href="https://micros0ft-support.com/login">click here</a> to reset it immediately to avoid account suspension.</p>
+<p>Regards,<br>IT Desk</p>
+</body>
+</html>

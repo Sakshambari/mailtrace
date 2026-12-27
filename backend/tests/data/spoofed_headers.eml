@@ -1,0 +1,17 @@
+Return-Path: <spammer@shady-server.net>
+Delivered-To: finance@company.com
+Received: from shady-server.net (unknown [185.185.185.185])
+	by mx.company.com (Postfix) with ESMTP id SPOOF999
+	for <finance@company.com>; Fri,  4 Sep 2026 12:00:00 +0000 (UTC)
+Message-ID: <fake-id-999@company.com>
+Date: Fri, 4 Sep 2026 12:00:00 +0000
+From: CEO <ceo@company.com>
+Reply-To: attacker-drop@gmail.com
+To: Finance Dept <finance@company.com>
+Subject: Wire Transfer Request - Confidential
+Content-Type: text/plain; charset="utf-8"
+
+Please process a wire transfer of $50,000 to the attached vendor immediately. 
+This is highly confidential. Reply to me directly if you have issues.
+
+- CEO
